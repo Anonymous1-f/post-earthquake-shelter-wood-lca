@@ -1,0 +1,7 @@
+data/raw/oekobaudat/*
+data/raw/faostat/*
+data/raw/ogm/*
+data/raw/afad/*
+!data/raw/*/.gitkeep
+__pycache__/
+*.pyc
