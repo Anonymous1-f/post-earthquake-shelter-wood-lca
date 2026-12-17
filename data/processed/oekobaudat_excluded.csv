@@ -1,0 +1,5 @@
+material,uuid,name,type,unit,rho_ds,a13_fos,a13_bio,c_fos,c_bio,d,a13_tot,excluded
+wood_fibre,5bfeefee-ad4c-474e-8efe-fbed20dc776a,Wood fiber insulation - dry process (German average),representative dataset,m3,,0.0863598064969666,-0.3372373828704481,0.002239113737859147,0.32229231372913736,-0.14663551432109723,-0.2508775763734815,no declared density
+wood_fibre,ee0c4b18-f9c9-44d1-8766-36db08856a2f,Wood fiber insulation - dry process (German average),representative dataset,m3,50.0,0.7906182917565786,-1.6306293059485775,0.0116989136666775,1.5106842385516508,-0.6258415934372178,-0.8400110141919988,density 50 kg/m3 outside ±40% of design value
+osb,22527f3b-5985-41a7-8028-655142979cfd,Oriented Strand Board (OSB),specific dataset,m3,630.0,0.3453978688126349,-2.284458549040111,0.022588869427188112,2.1190563195623775,1.051408008485927,-1.9360179886781428,biogenic uptake -2.28 kg CO2e/kg outside physical range
+particleboard,a0b063ad-b634-47d9-b23d-0e8822905837,Particleboard (raw) - Raw particleboard,average dataset,m3,662.0,0.18808919792898404,,0.016359479475434605,1.5689314762040938,-0.271886109143362,,biogenic uptake nan kg CO2e/kg outside physical range
